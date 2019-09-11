@@ -1,9 +1,5 @@
 [**HOME**](../../SkycoinProject/wiki) » [**DMSG**](./)
 ***
-
-**Roadmap**\
-**Changelog**
-***
 **Get Started**
 ***
 **Basics**\
