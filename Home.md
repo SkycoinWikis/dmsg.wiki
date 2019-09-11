@@ -10,9 +10,9 @@
 
 <a id="basics"> <img  src="../../Images/blob/master/banners/basics.png?raw=true" alt="Basics"> </a>
 
-* [Terminology](./terminology)\
-* [Entities](./entities)\
-* [Connection Handshake](./connection-handshake)\
-* [Frames](./frames)\
-* [Transports](./transport)\
+* [Terminology](./terminology)
+* [Entities](./entities)
+* [Connection Handshake](./connection-handshake)
+* [Frames](./frames)
+* [Transports](./transport)
 * [dmsg.Discovery](./dmsgdiscovery)
