@@ -1,9 +1,16 @@
 ![dmsg](../../Images/blob/master/headers/dmsg.png?raw=true)
 [**HOME**](../../SkycoinProject/wiki) » [**SOFTWARE**](../../SkycoinProject/wiki#software) » [**DMSG**](./) » **DMSG.DISCOVERY**
 
-## `dmsg.Discovery`
+# `dmsg.Discovery`
 
-### Entry
+### Table of Contents
+
+* [Entry](#entry)
+* [Endpoints](#endpoints)
+  * [GET Entry](#GET-entry)
+  * [POST Entry](#POST-entry)
+
+## Entry
 
 An entry within the `dmsg.Discovery` can either represent a `dmsg.Server` or a `dmsg.Client`. The `dmsg.Discovery` is a key-value store, in which entries (of either server or client) use their public keys as their "key".
 
@@ -71,11 +78,11 @@ The "Signature" field authenticates the entry. This is the process of generating
 
 The process of verifying an entry's signature will be similar.
 
-### Endpoints
+## Endpoints
 
 Only 3 endpoints need to be defined; Get Entry, Post Entry, and Get Available Servers.
 
-#### GET Entry
+### GET Entry
 
 Obtains a dmsg node's entry.
 
@@ -111,7 +118,7 @@ Possible Status Codes:
 
 - Internal Server Error (500) - something unexpected happened.
 
-#### POST Entry
+### POST Entry
 
 Posts an entry and replaces the current entry if valid.
 
