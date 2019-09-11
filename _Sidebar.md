@@ -5,7 +5,6 @@
 **Changelog**
 ***
 **Get Started**\
-Installation
 ***
 **Basics**\
 Terminology\
