@@ -4,7 +4,7 @@
 **Roadmap**\
 **Changelog**
 ***
-**Get Started**\
+**Get Started**
 ***
 **Basics**\
 Terminology\
