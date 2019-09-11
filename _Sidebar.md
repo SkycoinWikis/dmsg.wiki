@@ -1,4 +1,4 @@
-[**HOME**](../../SkycoinProject/wiki) » [**DMSG**](./)
+[**HOME**](../../SkycoinProject/wiki) » [**SOFTWARE**](../../SkycoinProject/wiki#software) » [**DMSG**](./)
 ***
 **Get Started**
 ***
