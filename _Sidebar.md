@@ -3,12 +3,12 @@
 **Get Started**
 ***
 **Basics**\
-Terminology\
-Entities\
-Connection Handshake\
-Frames\
-Transports\
-dmsg.Discovery
+[Terminology](./terminology)\
+[Entities](./entities)\
+[Connection Handshake](./connection-handshake)\
+[Frames](./frames)\
+[Transports](./transport)\
+[dmsg.Discovery](./dmsgdiscovery)
 ***
 **Tutorials**
 ***
