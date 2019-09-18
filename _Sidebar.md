@@ -1,7 +1,5 @@
 [**HOME**](../../SkycoinProject/wiki) » [**SOFTWARE**](../../SkycoinProject/wiki#software) » [**DMSG**](./)
 ***
-**Get Started**
-***
 **Basics**\
 [Terminology](./terminology)\
 [Entities](./entities)\
@@ -9,7 +7,3 @@
 [Frames](./frames)\
 [Transports](./transports)\
 [dmsg.Discovery](./dmsgdiscovery)
-***
-**Tutorials**
-***
-**Open Source Projects**
