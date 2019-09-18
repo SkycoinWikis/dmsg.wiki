@@ -13,5 +13,3 @@
 **Tutorials**
 ***
 **Open Source Projects**
-***
-[**Social Networks**](./#social-networks)
